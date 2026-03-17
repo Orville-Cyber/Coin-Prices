@@ -1,0 +1,78 @@
+{
+  "prices": [
+    { "coinType": "INDIAN_HEAD_CENT", "year": "ANY", "mintMark": "", "priceGood": 3.0, "priceFine": 6.0, "priceVF": 15.0, "priceXF": 35.0, "priceAU": 70.0, "priceMS63": 150.0, "note": null },
+    { "coinType": "INDIAN_HEAD_CENT", "year": "1877", "mintMark": "", "priceGood": 700.0, "priceFine": 1100.0, "priceVF": 1800.0, "priceXF": 2800.0, "priceAU": 4000.0, "priceMS63": 8000.0, "note": "Key date" },
+    { "coinType": "INDIAN_HEAD_CENT", "year": "1909", "mintMark": "S", "priceGood": 250.0, "priceFine": 375.0, "priceVF": 550.0, "priceXF": 800.0, "priceAU": 1200.0, "priceMS63": 2500.0, "note": "Key date" },
+
+    { "coinType": "WHEAT_CENT", "year": "ANY", "mintMark": "", "priceGood": 0.10, "priceFine": 0.15, "priceVF": 0.25, "priceXF": 0.50, "priceAU": 1.0, "priceMS63": 3.0, "note": null },
+    { "coinType": "WHEAT_CENT", "year": "1909", "mintMark": "S", "priceGood": 80.0, "priceFine": 110.0, "priceVF": 150.0, "priceXF": 220.0, "priceAU": 350.0, "priceMS63": 800.0, "note": "Key date" },
+    { "coinType": "WHEAT_CENT", "year": "1909", "mintMark": "S", "priceGood": 700.0, "priceFine": 900.0, "priceVF": 1300.0, "priceXF": 1900.0, "priceAU": 2800.0, "priceMS63": 6000.0, "note": "Key date — 1909-S VDB" },
+    { "coinType": "WHEAT_CENT", "year": "1914", "mintMark": "D", "priceGood": 175.0, "priceFine": 280.0, "priceVF": 475.0, "priceXF": 800.0, "priceAU": 1400.0, "priceMS63": 4000.0, "note": "Key date" },
+    { "coinType": "WHEAT_CENT", "year": "1922", "mintMark": "", "priceGood": 10.0, "priceFine": 18.0, "priceVF": 30.0, "priceXF": 55.0, "priceAU": 110.0, "priceMS63": 400.0, "note": "Semi-key — no D" },
+    { "coinType": "WHEAT_CENT", "year": "1931", "mintMark": "S", "priceGood": 65.0, "priceFine": 90.0, "priceVF": 120.0, "priceXF": 150.0, "priceAU": 195.0, "priceMS63": 350.0, "note": "Semi-key" },
+
+    { "coinType": "LINCOLN_MEMORIAL_CENT", "year": "ANY", "mintMark": "", "priceGood": 0.01, "priceFine": 0.02, "priceVF": 0.05, "priceXF": 0.10, "priceAU": 0.25, "priceMS63": 1.0, "note": null },
+
+    { "coinType": "BUFFALO_NICKEL", "year": "ANY", "mintMark": "", "priceGood": 2.0, "priceFine": 4.0, "priceVF": 10.0, "priceXF": 25.0, "priceAU": 60.0, "priceMS63": 150.0, "note": null },
+    { "coinType": "BUFFALO_NICKEL", "year": "1916", "mintMark": "", "priceGood": 600.0, "priceFine": 900.0, "priceVF": 1600.0, "priceXF": 2500.0, "priceAU": 4500.0, "priceMS63": 10000.0, "note": "DDO key date" },
+    { "coinType": "BUFFALO_NICKEL", "year": "1918", "mintMark": "D", "priceGood": 70.0, "priceFine": 150.0, "priceVF": 400.0, "priceXF": 900.0, "priceAU": 2500.0, "priceMS63": 12000.0, "note": "Key date" },
+    { "coinType": "BUFFALO_NICKEL", "year": "1937", "mintMark": "D", "priceGood": 400.0, "priceFine": 550.0, "priceVF": 750.0, "priceXF": 950.0, "priceAU": 1200.0, "priceMS63": 1800.0, "note": "3-legged key date" },
+
+    { "coinType": "JEFFERSON_NICKEL", "year": "ANY", "mintMark": "", "priceGood": 0.05, "priceFine": 0.10, "priceVF": 0.25, "priceXF": 0.75, "priceAU": 2.0, "priceMS63": 8.0, "note": null },
+    { "coinType": "JEFFERSON_NICKEL", "year": "1942", "mintMark": "P", "priceGood": 1.50, "priceFine": 2.50, "priceVF": 4.0, "priceXF": 7.0, "priceAU": 15.0, "priceMS63": 40.0, "note": "Wartime silver" },
+    { "coinType": "JEFFERSON_NICKEL", "year": "1950", "mintMark": "D", "priceGood": 10.0, "priceFine": 14.0, "priceVF": 20.0, "priceXF": 28.0, "priceAU": 40.0, "priceMS63": 80.0, "note": "Semi-key" },
+
+    { "coinType": "BARBER_DIME", "year": "ANY", "mintMark": "", "priceGood": 4.0, "priceFine": 8.0, "priceVF": 20.0, "priceXF": 50.0, "priceAU": 110.0, "priceMS63": 300.0, "note": null },
+    { "coinType": "BARBER_DIME", "year": "1894", "mintMark": "S", "priceGood": 1500000.0, "priceFine": null, "priceVF": null, "priceXF": null, "priceAU": null, "priceMS63": null, "note": "Proof only — extreme rarity" },
+
+    { "coinType": "MERCURY_DIME", "year": "ANY", "mintMark": "", "priceGood": 3.0, "priceFine": 4.0, "priceVF": 5.0, "priceXF": 8.0, "priceAU": 20.0, "priceMS63": 55.0, "note": null },
+    { "coinType": "MERCURY_DIME", "year": "1916", "mintMark": "D", "priceGood": 700.0, "priceFine": 1100.0, "priceVF": 2000.0, "priceXF": 3500.0, "priceAU": 6000.0, "priceMS63": 15000.0, "note": "Key date" },
+    { "coinType": "MERCURY_DIME", "year": "1942", "mintMark": "", "priceGood": 3.0, "priceFine": 4.0, "priceVF": 6.0, "priceXF": 10.0, "priceAU": 25.0, "priceMS63": 60.0, "note": "1942/1 DDO — verify" },
+
+    { "coinType": "ROOSEVELT_DIME", "year": "ANY", "mintMark": "", "priceGood": 0.10, "priceFine": 0.15, "priceVF": 0.25, "priceXF": 0.50, "priceAU": 1.0, "priceMS63": 4.0, "note": null },
+    { "coinType": "ROOSEVELT_DIME", "year": "1950", "mintMark": "S", "priceGood": 0.10, "priceFine": 0.15, "priceVF": 0.25, "priceXF": 0.60, "priceAU": 1.50, "priceMS63": 8.0, "note": "Silver" },
+
+    { "coinType": "BARBER_QUARTER", "year": "ANY", "mintMark": "", "priceGood": 7.0, "priceFine": 14.0, "priceVF": 40.0, "priceXF": 100.0, "priceAU": 200.0, "priceMS63": 500.0, "note": null },
+    { "coinType": "BARBER_QUARTER", "year": "1901", "mintMark": "S", "priceGood": 3000.0, "priceFine": 8000.0, "priceVF": 25000.0, "priceXF": 60000.0, "priceAU": 120000.0, "priceMS63": 350000.0, "note": "Key date" },
+
+    { "coinType": "STANDING_LIBERTY_QUARTER", "year": "ANY", "mintMark": "", "priceGood": 8.0, "priceFine": 15.0, "priceVF": 30.0, "priceXF": 65.0, "priceAU": 130.0, "priceMS63": 300.0, "note": null },
+    { "coinType": "STANDING_LIBERTY_QUARTER", "year": "1916", "mintMark": "", "priceGood": 4000.0, "priceFine": 7000.0, "priceVF": 12000.0, "priceXF": 20000.0, "priceAU": 30000.0, "priceMS63": 60000.0, "note": "Key date" },
+    { "coinType": "STANDING_LIBERTY_QUARTER", "year": "1918", "mintMark": "S", "priceGood": 120.0, "priceFine": 200.0, "priceVF": 450.0, "priceXF": 1000.0, "priceAU": 2500.0, "priceMS63": 10000.0, "note": "8/7 overdate" },
+
+    { "coinType": "WASHINGTON_QUARTER", "year": "ANY", "mintMark": "", "priceGood": 0.25, "priceFine": 0.35, "priceVF": 0.75, "priceXF": 2.0, "priceAU": 5.0, "priceMS63": 15.0, "note": null },
+    { "coinType": "WASHINGTON_QUARTER", "year": "1932", "mintMark": "D", "priceGood": 100.0, "priceFine": 150.0, "priceVF": 250.0, "priceXF": 400.0, "priceAU": 700.0, "priceMS63": 2000.0, "note": "Key date" },
+    { "coinType": "WASHINGTON_QUARTER", "year": "1932", "mintMark": "S", "priceGood": 100.0, "priceFine": 150.0, "priceVF": 250.0, "priceXF": 400.0, "priceAU": 700.0, "priceMS63": 2000.0, "note": "Key date" },
+
+    { "coinType": "BARBER_HALF_DOLLAR", "year": "ANY", "mintMark": "", "priceGood": 15.0, "priceFine": 25.0, "priceVF": 65.0, "priceXF": 160.0, "priceAU": 325.0, "priceMS63": 900.0, "note": null },
+    { "coinType": "BARBER_HALF_DOLLAR", "year": "1892", "mintMark": "O", "priceGood": 60.0, "priceFine": 100.0, "priceVF": 250.0, "priceXF": 600.0, "priceAU": 1200.0, "priceMS63": 4000.0, "note": "Micro O variety" },
+
+    { "coinType": "WALKING_LIBERTY_HALF_DOLLAR", "year": "ANY", "mintMark": "", "priceGood": 15.0, "priceFine": 18.0, "priceVF": 22.0, "priceXF": 35.0, "priceAU": 65.0, "priceMS63": 150.0, "note": null },
+    { "coinType": "WALKING_LIBERTY_HALF_DOLLAR", "year": "1921", "mintMark": "", "priceGood": 100.0, "priceFine": 200.0, "priceVF": 500.0, "priceXF": 1200.0, "priceAU": 3000.0, "priceMS63": 10000.0, "note": "Key date" },
+    { "coinType": "WALKING_LIBERTY_HALF_DOLLAR", "year": "1921", "mintMark": "D", "priceGood": 90.0, "priceFine": 175.0, "priceVF": 450.0, "priceXF": 1100.0, "priceAU": 2800.0, "priceMS63": 9000.0, "note": "Key date" },
+
+    { "coinType": "FRANKLIN_HALF_DOLLAR", "year": "ANY", "mintMark": "", "priceGood": 12.0, "priceFine": 14.0, "priceVF": 16.0, "priceXF": 20.0, "priceAU": 30.0, "priceMS63": 60.0, "note": null },
+    { "coinType": "FRANKLIN_HALF_DOLLAR", "year": "1948", "mintMark": "", "priceGood": 12.0, "priceFine": 14.0, "priceVF": 18.0, "priceXF": 25.0, "priceAU": 40.0, "priceMS63": 90.0, "note": "First year" },
+
+    { "coinType": "KENNEDY_HALF_DOLLAR", "year": "ANY", "mintMark": "", "priceGood": 0.50, "priceFine": 0.75, "priceVF": 1.25, "priceXF": 2.50, "priceAU": 5.0, "priceMS63": 15.0, "note": null },
+    { "coinType": "KENNEDY_HALF_DOLLAR", "year": "1964", "mintMark": "", "priceGood": 12.0, "priceFine": 13.0, "priceVF": 14.0, "priceXF": 16.0, "priceAU": 20.0, "priceMS63": 35.0, "note": "Silver — first year" },
+
+    { "coinType": "MORGAN_DOLLAR", "year": "ANY", "mintMark": "", "priceGood": 25.0, "priceFine": 28.0, "priceVF": 32.0, "priceXF": 40.0, "priceAU": 60.0, "priceMS63": 110.0, "note": null },
+    { "coinType": "MORGAN_DOLLAR", "year": "1893", "mintMark": "S", "priceGood": 3500.0, "priceFine": 8000.0, "priceVF": 20000.0, "priceXF": 40000.0, "priceAU": 80000.0, "priceMS63": 400000.0, "note": "King of Morgan dollars" },
+    { "coinType": "MORGAN_DOLLAR", "year": "1895", "mintMark": "", "priceGood": null, "priceFine": null, "priceVF": null, "priceXF": null, "priceAU": null, "priceMS63": 75000.0, "note": "Proof only" },
+    { "coinType": "MORGAN_DOLLAR", "year": "1889", "mintMark": "CC", "priceGood": 500.0, "priceFine": 900.0, "priceVF": 2500.0, "priceXF": 6000.0, "priceAU": 15000.0, "priceMS63": 70000.0, "note": "Key date" },
+    { "coinType": "MORGAN_DOLLAR", "year": "1901", "mintMark": "", "priceGood": 90.0, "priceFine": 175.0, "priceVF": 700.0, "priceXF": 3000.0, "priceAU": 12000.0, "priceMS63": 60000.0, "note": "Semi-key" },
+    { "coinType": "MORGAN_DOLLAR", "year": "1921", "mintMark": "", "priceGood": 25.0, "priceFine": 28.0, "priceVF": 32.0, "priceXF": 38.0, "priceAU": 55.0, "priceMS63": 100.0, "note": "Common date — last year" },
+
+    { "coinType": "PEACE_DOLLAR", "year": "ANY", "mintMark": "", "priceGood": 25.0, "priceFine": 28.0, "priceVF": 32.0, "priceXF": 40.0, "priceAU": 65.0, "priceMS63": 120.0, "note": null },
+    { "coinType": "PEACE_DOLLAR", "year": "1921", "mintMark": "", "priceGood": 90.0, "priceFine": 130.0, "priceVF": 200.0, "priceXF": 350.0, "priceAU": 600.0, "priceMS63": 2000.0, "note": "First year — high relief" },
+    { "coinType": "PEACE_DOLLAR", "year": "1928", "mintMark": "", "priceGood": 150.0, "priceFine": 200.0, "priceVF": 280.0, "priceXF": 400.0, "priceAU": 650.0, "priceMS63": 1800.0, "note": "Key date" },
+    { "coinType": "PEACE_DOLLAR", "year": "1934", "mintMark": "S", "priceGood": 50.0, "priceFine": 80.0, "priceVF": 175.0, "priceXF": 450.0, "priceAU": 1500.0, "priceMS63": 8000.0, "note": "Semi-key" },
+
+    { "coinType": "EISENHOWER_DOLLAR", "year": "ANY", "mintMark": "", "priceGood": 1.0, "priceFine": 1.25, "priceVF": 2.0, "priceXF": 3.0, "priceAU": 5.0, "priceMS63": 12.0, "note": null },
+    { "coinType": "EISENHOWER_DOLLAR", "year": "1972", "mintMark": "", "priceGood": 1.0, "priceFine": 1.25, "priceVF": 2.0, "priceXF": 3.0, "priceAU": 6.0, "priceMS63": 20.0, "note": "Type 2 reverse variety" },
+
+    { "coinType": "SUSAN_B_ANTHONY_DOLLAR", "year": "ANY", "mintMark": "", "priceGood": 1.0, "priceFine": 1.0, "priceVF": 1.25, "priceXF": 1.50, "priceAU": 2.0, "priceMS63": 5.0, "note": null },
+    { "coinType": "SUSAN_B_ANTHONY_DOLLAR", "year": "1979", "mintMark": "S", "priceGood": 2.0, "priceFine": 2.5, "priceVF": 3.0, "priceXF": 4.0, "priceAU": 6.0, "priceMS63": 15.0, "note": "Type 2 — Filled S" },
+    { "coinType": "SUSAN_B_ANTHONY_DOLLAR", "year": "1981", "mintMark": "S", "priceGood": 5.0, "priceFine": 6.0, "priceVF": 8.0, "priceXF": 10.0, "priceAU": 14.0, "priceMS63": 30.0, "note": "Type 2 — scarce" }
+  ]
+}
